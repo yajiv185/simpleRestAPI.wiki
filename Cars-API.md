@@ -61,6 +61,8 @@ ResponseCode   |   Response
 
 Method: PUT/api/cars/{carId}/
 
+**Note**:- Send only field that you want to change, remaining field will not be updated.
+
 Send content type as text/JSON in the body of HTTP request.
 
 API field description:
