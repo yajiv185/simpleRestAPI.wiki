@@ -55,6 +55,7 @@ ResponseCode   |   Response
 ### Seller Update
 
 Method: PUT/api/sellers/{sellerId}/
+**Note**:- Send only field that you want to change, remaining field will not be updated.
 
 Send content type as text/JSON in the body of HTTP request.
 
